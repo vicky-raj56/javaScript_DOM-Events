@@ -1,0 +1,76 @@
+/* ===== CSS VARIABLES ===== */
+:root {
+  --bg: #f2f4f8;
+  --card-bg: rgba(255, 255, 255, 0.6);
+  --text: #111;
+  --border: rgba(0, 0, 0, 0.1);
+}
+
+/* ===== SYSTEM DARK MODE ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --card-bg: rgba(255, 255, 255, 0.12);
+    --text: #fff;
+    --border: rgba(255, 255, 255, 0.25);
+  }
+}
+
+/* ===== MANUAL DARK MODE (JS ADD CLASS HERE) ===== */
+body.dark {
+  --bg: #0f172a;
+  --card-bg: rgba(255, 255, 255, 0.12);
+  --text: #fff;
+  --border: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== MANUAL LIGHT MODE (JS ADD CLASS HERE) ===== */
+body.light {
+  --bg: #f2f4f8;
+  --card-bg: rgba(255, 255, 255, 0.6);
+  --text: #111;
+  --border: rgba(0, 0, 0, 0.1);
+}
+
+/* ===== BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== TOGGLE BUTTON ===== */
+#themeToggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 14px;
+  font-size: 18px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+/* ===== GLASS CARD ===== */
+.glass-card {
+  width: 300px;
+  padding: 24px;
+  text-align: center;
+  border-radius: 16px;
+
+  background: var(--card-bg);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+}

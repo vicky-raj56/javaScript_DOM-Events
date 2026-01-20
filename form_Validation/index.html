@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormValidation</title>
+    <link rel="stylesheet" href="../form_Validation/style.css" />
+  </head>
+  <body>
+    <div id="main">
+      <form>
+        <h3>Form Validation Form</h3>
+        <input
+          autocomplete="off"
+          id="email"
+          class="form-validation"
+          type="email"
+          placeholder="enter email"
+        />
+        <!-- <br /> -->
+        <small class="errorPop error1">plese enter a valid email!...</small>
+        <div style="width: 100%; position: relative">
+          <input
+            autocomplete="off"
+            id="password"
+            class="form-validation"
+            type="password"
+            placeholder="enter password"
+          />
+          <span
+            id="span"
+            style="position: absolute; top: 8px; cursor: pointer; right: 50px"
+            >show</span
+          >
+        </div>
+
+        <!-- <br> -->
+        <small class="errorPop error2">plese enter a vaild password!...</small>
+        <button id="btn">submit</button>
+        <small class="errorPop" id="success-msg">submit successfully</small>
+      </form>
+    </div>
+
+    <script src="../form_Validation/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Download Simulation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="glass-card">
+      <h2>Downloading</h2>
+      <p id="fileName">file_name.zip</p>
+
+      <!-- Progress bar container -->
+      <div class="progress-box">
+        <!-- JS yahan width change karega -->
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <!-- Percentage text -->
+      <span class="percentage" id="progressText">0%</span>
+
+      <!-- Buttons -->
+      <div class="btn-group">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </div>
+
+    <!-- JS file tum khud likhna -->
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+body{
+      background-color: #2222;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+
+}
+body html{
+      height: 100%;
+      width: 100%;
+      box-sizing: border-box;
+}
+/* input */
+#input{
+      padding: 5px;
+      margin: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      outline: none;
+}
+
+#form span{
+      margin-left: 5px;
+      border: 1px solid #ccc;
+      padding: 5px;
+      cursor: pointer;
+      border-radius: 10px;
+}
